@@ -1,4 +1,8 @@
-The following are suggested UX improvements that would effect multiple Aragon apps.
+As I have been desining the Aragon Planning app, I am document UX suggestions that would effect Aragon design patterns in general.The following are suggested UX improvements that would effect multiple Aragon apps.
+
+Reference
+* [Planning App Design Files](https://invis.io/HAHB403FRXY)
+* [Planning App Github Repo](https://github.com/Giveth/planning-app)
 
 # Meta
 ## 1. Field Labels
@@ -19,9 +23,12 @@ The following are suggested UX improvements that would effect multiple Aragon ap
   * Which app triggered the vote
   * Adding more vote types to voting app
   * Visual indicator whether I voted and what my vote was
-* Remove "view vote" button. Allow user to open the vote up by clicking anywhere in the row.
-## 6. Voting Side Panel (View Vote)
-* Update the location of Quorum and terminology used to display the percentage of people that have voted
-* Move the "Created By" to the top left and abbreviate the address like 0x453b...8177 (but allow to see full address on hover)
-* Move the time remaining / status to the top right
+* Remove "view vote" button. Allow user to open vote side panel by clicking anywhere in the row.
+## 6. Voting Side Panel (View/Execute Vote)
+* Update the location of Quorum / people that have voted
+* Update the terminology used to display the percentage of people that have voted (quorum is a parameter, not the percentage that have participated)
+* Display the number of voting tokens and token type (e.g. is it the DAOs tokens, etc?)
+* Move the "Created By" to the top left
+* Abbreviate the Created By address to be 0x453b...8177 (but show full address on hover)
+* Move the Time Remaining / Status to top right
 
