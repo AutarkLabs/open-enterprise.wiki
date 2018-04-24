@@ -1,4 +1,4 @@
-As I have been desining the Aragon Planning app, I am document UX suggestions that would effect Aragon design patterns in general.The following are suggested UX improvements that would effect multiple Aragon apps.
+As I have been designing the Aragon Planning app, I am document UX suggestions that would effect Aragon design patterns in general. The following are suggested UX improvements that would effect multiple Aragon apps.
 
 Reference
 * [Planning App Design Files](https://invis.io/HAHB403FRXY)
@@ -6,7 +6,7 @@ Reference
 
 # Meta
 ## 1. Field Labels
-* Update the Location of required star, and remove colon
+* Update the Location of required star, and remove colon (see: https://github.com/aragon/aragon-ui/issues/151)
 
 ## 2. No data use case
 * Change the default text (see: https://github.com/aragon/aragon-apps/issues/245)
