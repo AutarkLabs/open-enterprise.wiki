@@ -1,4 +1,4 @@
-As I have been designing the Aragon Planning app, I am documenting UX suggestions that would effect Aragon design patterns in general.
+As I have been designing the Aragon Planning app and thinking through UX decisions, I have in parallel been thinking about how my designs impact Aragon UI patterns in general. Hence I plan to document cross-application UX suggestions in this document here, providing justifications for the different decisions. 
 
 Reference
 * [Planning App Design Files](https://invis.io/HAHB403FRXY)
