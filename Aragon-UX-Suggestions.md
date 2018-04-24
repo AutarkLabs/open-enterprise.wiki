@@ -14,9 +14,9 @@ Reference
   * see: https://github.com/aragon/aragon-apps/issues/245
 
 ## 3. Top Level Actions
-* Rethink the UX of top level page actions when there are tabs. We probably don't want these action buttons to change after the tabs are changed. 
+* Rethink the UX of top level page actions when there are tabs.
   * Tab-specific actions should be below the row of tabs
-  * Action buttons above the tabs should be considered more global/generic for the entire app (perhaps one that relates to creating/adding the major object in the scope of the app)
+  * The Action buttons above the Tabs should never change when in the same app, and should be considered more global/generic for the entire app (perhaps it is the action that relates to creating/adding the major object in the scope of the app)
 
 ## 4. Terminology
 * The term "Min. quorum" used during onboarding a DAO is redundant, as quorum implies a minimum. I suggest removing "Min."
