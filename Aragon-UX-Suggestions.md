@@ -6,10 +6,12 @@ Reference
 
 # Meta
 ## 1. Field Labels
-* Update the Location of required star, and remove colon (see: https://github.com/aragon/aragon-ui/issues/151)
+* Update the location of required star, and remove colon
+  * see: https://github.com/aragon/aragon-ui/issues/151
 
 ## 2. No data use case
-* Change the default text (see: https://github.com/aragon/aragon-apps/issues/245)
+* Change the default text
+  * see: https://github.com/aragon/aragon-apps/issues/245
 
 ## 3. Top Level Actions
 * Rethink the UX of top level page actions when there are tabs. We probably don't want these action buttons to change after the tabs are changed. Tab-level actions should be below the row of tabs, and the action above the tabs should be global for the entire app
