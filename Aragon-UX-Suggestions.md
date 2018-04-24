@@ -25,6 +25,7 @@ Reference
   * Which app triggered the vote
   * Adding more vote types to voting app
   * Visual indicator whether I voted and what my vote was
+  * Permission/role/group membership required for the vote (if any)
 * Remove "view vote" button. Allow user to open vote side panel by clicking anywhere in the row.
 ## 6. Voting Side Panel (View/Execute Vote)
 * Update the location of Quorum / people that have voted
