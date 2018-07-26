@@ -52,29 +52,6 @@ Note: The completion of what we call the “Projects App” now needs to partial
 * Enhancement Plan for Decentralized Git Cross-Compatibility (Document)
   * This impacts two apps in our suite (Consensus, Projects)
 
-## Team
-There were two part-timers we had originally planned for (Oz, Anar) but they ended up finding more regular work soon after we won the grant. We were able to lock in replacements for them at the end of May (Otto, Deam) who have been very helpful, and we plan to continue working with them. 
-
-Based on this, and what we have learned, we have an official new team composition & commitments. We adjusted commitments to allow for more engineering budget and to prioritize skill sets most crucial to ultimate delivery.
-
-* Quazia: Full-time
-* Deam: Full-time
-* Otto: 25 hrs/wk
-* Kevin: 20 hrs/wk
-* Sean: 20 hrs/wk
-* Yalda: 20-30 hrs/wk
-  * Larger commitment at milestone start & end
-* Radek: 15 hrs/wk
-
-**Otto Garcia - Full Stack Developer**
-
-Otto is a multidisciplinary self-taught developer and open source lover. He has been focused in the crypto space since 2013, involved into several altcoin community projects and blockchain startups in different fields, from mining pools to PoW algorithms, and lately doing Ethereum and dApps research, blockchain technical education programs, and managing several successful crypto communities in Spain and online with Kybern Systems.
-
-
-**Deam - Full Stack Developer**
-
-Deam has been a web developer for nearly 4 years, and is mostly self-taught through open source work. Previously he worked for a small Danish startup, Peergrade, and another startup, RemoteMore. He has been contributing to Giveth since March and is starting to dive more into Ethereum smart contracts and Solidity.
-
 ## What We Have Learned
 1. Estimating timelines is hard, especially when estimating how long it will take to build complex, user-facing apps with cross-app forwarding, on top of a new dapp framework.
 2. The architecture of the Aragon wrapper should be enhanced. We had to make user experience sacrifices to work within the architecture. (It will be hard to build products that are adopted en masse unless we ensure that technical architectures can optimize for both security and UX in parallel.)
