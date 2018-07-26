@@ -67,12 +67,13 @@ Based on this, and what we have learned, we have an official new team compositio
 * Radek: 15 hrs/wk
 
 **Otto Garcia - Full Stack Developer**
+
 Otto is a multidisciplinary self-taught developer and open source lover. He has been focused in the crypto space since 2013, involved into several altcoin community projects and blockchain startups in different fields, from mining pools to PoW algorithms, and lately doing Ethereum and dApps research, blockchain technical education programs, and managing several successful crypto communities in Spain and online with Kybern Systems.
-Socials: Github - LinkedIn
+
 
 **Deam - Full Stack Developer**
+
 Deam has been a web developer for nearly 4 years, and is mostly self-taught through open source work. Previously he worked for a small Danish startup, Peergrade, and another startup, RemoteMore. He has been contributing to Giveth since March and is starting to dive more into Ethereum smart contracts and Solidity.
-Socials: Github
 
 ## What We Have Learned
 1. Estimating timelines is hard, especially when estimating how long it will take to build complex, user-facing apps with cross-app forwarding, on top of a new dapp framework.
