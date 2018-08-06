@@ -12,5 +12,5 @@ Day 1 (First 6 hours)
 ## Hackathon 2
 * Non-Nest grantees are competing to win a new $150k Nest grant. People should pre-apply to have a 'seat' in the hackathon. The weekend is spent hacking together a POC. Only teams with all members committed can win the grant. 
 
-## Judging
+### Judging
 The previous Nest grant winners + Aragon are the judges. Each Nest grantee winner gets special voting tokens specifically for this hackathon and uses the Survey app to vote on different judging categories. Grantees that aren't technical can't judge someones solidity and will be excluded from those votes. Aragon can decide to veto the top winner if they feel, since this is an experiment and there may be bribing.
