@@ -7,7 +7,7 @@ Day 1 (First 6 hours)
 * The Nest teams present their work, problems they went through, things to be aware of
 
 ## Hackathon 1
-* All of the existing Nest grantees (and Aragon One members) are in one giant team. They decide one application to hack the whole weekend. There are three teams working in coordination, and one lead is assigned per team: Product <--> Design <--> Development. There is no judging, but a new Nest proposal is made for this app to find a team to continue the work. Existing grantees or new people can apply and compete to win it - or ideally come to consensus on the proper team to carry it forward!
+* All of the existing Nest grantees (and Aragon One members) are in one giant team. They decide one application to hack the whole weekend. There are three teams working in coordination, and one lead (from Aragon?) is assigned per team: Product <--> Design <--> Development. There is no judging, but a new Nest proposal is made for this app to find a team to continue the work. Existing grantees or new people can apply and compete to win it - or ideally come to consensus on the proper team to carry it forward!
 
 ## Hackathon 2
 * Non-Nest grantees are competing to win a new $150k Nest grant. People should pre-apply to have a 'seat' in the hackathon. The weekend is spent hacking together a POC. Only teams with all members committed can win the grant. 
