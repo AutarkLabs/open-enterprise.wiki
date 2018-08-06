@@ -3,7 +3,7 @@ Aragon Nest: The Hackathon
 3 day hackathon, with two hackathons happening in parallel:
 
 Day 1 (First 6 hours)
-* Aragon has talks about Nest, aragonOS, ACL, aragon-UI etc.
+* Aragon has talks about aragonOS, ACL, using aragon-UI etc.
 * The Nest teams present their work, problems they went through, things to be aware of
 
 ## Hackathon 1
